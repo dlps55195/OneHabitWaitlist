@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OneHabit — Early Access</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-page: #EDEDED;
+            --bg-card: #F7F6F3;
+            --text-primary: #111111;
+            --text-secondary: #555555;
+            --text-muted: #888888;
+            --accent-black: #000000;
+            --border-light: #e0e0e0;
+            --input-bg: #fafafa;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: var(--bg-page);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .card {
+            background-color: var(--bg-card);
+            width: 100%;
+            max-width: 700px; 
+            padding: 80px; 
+            border-radius: 0px; 
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        .eyebrow {
+            font-size: 13px;
+            font-weight: 500;
+            color: var(--text-muted);
+            margin-bottom: 16px; /* Squashed from 20px */
+            letter-spacing: 0.01em;
+        }
+
+        .headline {
+            font-size: 34px; 
+            font-weight: 700;
+            line-height: 1.4; /* Heading line height remains untouched */
+            color: var(--text-primary);
+            margin-bottom: 20px; /* Squashed from 24px */
+            letter-spacing: -0.03em;
+            max-width: 480px; 
+        }
+
+        .description {
+            font-size: 15px;
+            line-height: 1.4; /* Squashed from 1.6 */
+            color: var(--text-secondary);
+            margin-bottom: 24px; /* Squashed from 28px */
+            letter-spacing: -0.01em;
+            max-width: 540px;
+        }
+
+        .divider {
+            height: 1px;
+            background-color: var(--border-light);
+            margin-bottom: 24px; /* Squashed from 28px */
+            border: none;
+            width: 100%;
+        }
+
+        .features-list {
+            list-style: none;
+            margin-bottom: 32px; /* Squashed from 40px */
+            max-width: 540px;
+        }
+
+        .features-list li {
+            position: relative;
+            padding-left: 24px;
+            margin-bottom: 12px; /* Squashed from 16px */
+            font-size: 15px;
+            line-height: 1.4; /* Squashed from 1.6 */
+            color: var(--text-secondary);
+        }
+
+        .features-list li::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 8px; /* Adjusted for squashed line-height */
+            width: 5px;
+            height: 5px;
+            background-color: var(--text-secondary);
+            border-radius: 50%;
+        }
+
+        .form-container {
+            width: 100%;
+            max-width: 540px;
+        }
+
+        .email-input {
+            width: 100%;
+            padding: 12px 16px; /* Squashed vertical padding */
+            font-size: 15px;
+            border: 1px solid var(--border-light);
+            background-color: var(--input-bg);
+            color: var(--text-primary);
+            margin-bottom: 12px; /* Squashed from 16px */
+            border-radius: 2px;
+            font-family: inherit;
+        }
+
+        .email-input::placeholder {
+            color: #959595;
+            font-weight: 400;
+        }
+
+        .cta-button {
+            width: 100%;
+            padding: 14px; /* Squashed vertical padding */
+            background-color: var(--accent-black);
+            color: white;
+            font-size: 16px;
+            font-weight: 700;
+            border: none;
+            cursor: pointer;
+            margin-bottom: 24px; /* Squashed from 32px */
+            border-radius: 4px;
+            letter-spacing: 0.01em;
+            font-family: inherit;
+        }
+
+        .footer-info {
+            text-align: center;
+        }
+
+        .waitlist-status {
+            font-size: 15px;
+            color: var(--text-secondary);
+            margin-bottom: 8px; /* Squashed from 12px */
+        }
+
+        .waitlist-status strong {
+            color: var(--text-primary);
+            font-weight: 800;
+        }
+
+        .terms-text {
+            font-size: 12px;
+            color: #aaaaaa;
+            letter-spacing: 0.01em;
+        }
+
+        @media (max-width: 600px) {
+            .card {
+                padding: 40px 24px;
+            }
+            .headline {
+                font-size: 28px;
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <main class="card">
+        <div class="eyebrow">OneHabit — Early Access</div>
+        
+        <h1 class="headline">Finally, a habit app that knows missing a day is fine.</h1>
+        
+        <p class="description">
+            You pick one role— student, freelancer, whatever. OneHabit builds you 3–5 habits around it. Then you get 30 days to actually do them.
+        </p>
+
+        <hr class="divider">
+
+        <ul class="features-list">
+            <li>Most people fail habit apps by day 14. OneHabit is built assuming that will happen, so missing days is fine.</li>
+            <li>Your habits come from your role, so they fit your life instead of someone else's routine.</li>
+            <li>At the end, you get a plain-language breakdown of what your 30 days actually looked like.</li>
+        </ul>
+
+        <form action="https://submit-form.com/fEimQmYNm" method="POST" class="form-container">
+            <input type="email" name="email" class="email-input" placeholder="your@email.com" required>
+            <button type="submit" class="cta-button">Claim Your Spot</button>
+            
+            <div class="footer-info">
+                <p class="waitlist-status">You're <strong>#7</strong> on the waitlist.</p>
+                <p class="terms-text">No credit card or spam. Early access only.</p>
+            </div>
+        </form>
+    </main>
+
+</body>
+</html>
